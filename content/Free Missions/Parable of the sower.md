@@ -100,7 +100,6 @@ Looking at fire fills the user with an immense sense of conform and bliss. Roll 
 Non-linear trees? 
 * Instructions to drink stuff prior. 
 * Trees to far leads into another dimension.
-* 
 
 
 ## Meeting John Person (@ trailhead 7)

@@ -193,6 +193,7 @@ plugins:
     enabled: true
     options:
       links:
+        "This is a work of fiction": "#"
         GitHub: https://github.com/jackyzha0/quartz
         Discord Community: https://discord.gg/cRFFHYye7t
   - source: github:quartz-community/recent-notes

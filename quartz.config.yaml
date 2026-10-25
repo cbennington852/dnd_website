@@ -219,6 +219,9 @@ plugins:
       links:
         GitHub: https://github.com/cbennington852/dnd_website
         Creator Homepage: https://www.charlesbennington.com/
+        "This story is a work of fiction. Any resemblance to actual persons, living or dead, or actual events is purely coincidental." : "#"
+
+
   - source: github:quartz-community/recent-notes
     enabled: false
   - source: github:quartz-community/spacer

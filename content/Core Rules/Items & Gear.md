@@ -4,6 +4,36 @@ Buying things requires good finances. Upon buying things, Agents are required to
 
 Purchasing items is done though a finance roll. If players desire to increase their finance, they can purchase an investment, or they can level up their finance skills. If an item is not below on the items and gear list, DM's can make the items stats whatever they deem fair, and the cost difficulty should reflect the approximant real world value. 
 
+```mermaid
+graph TD
+    A[1.<br><i>Demolitions & Heavy Weapons use INT</i>] --> B[2.Stat Buff<br><i>+10% to any Base Stat</i>]
+    B --> C[3.Inside Buyers<br><i>Weapons cost 1 level cheaper</i>]
+    C --> D[4.Ghost Guns<br><i>Military Restricted weapons crafted at home</i>]
+    D --> E[5.My Baby<br><i>Create Custom Weapon: Major Expense or below</i>]
+
+    E -->|Choose One Buff| E1[+30% Accuracy]
+    E -->|Choose One Buff| E2[+1d6 Damage]
+
+    E1 --> F[Improvements<br><i>Upgrade Custom Weapon</i>]
+    E2 --> F
+
+    F -->|Option 1| F1[+10% Lethality]
+    F -->|Option 2| F2[+1d6 Status Effect/Turn<br><i>Poison, Fire, or Radiation</i>]
+    F -->|Option 3| F3[Self-Destruct Detonator<br><i>1/Session: 2d20 in 30m radius</i>]
+
+    style A fill:#2d3748,stroke:#cbd5e0,color:#fff
+    style B fill:#2d3748,stroke:#cbd5e0,color:#fff
+    style C fill:#2d3748,stroke:#cbd5e0,color:#fff
+    style D fill:#2d3748,stroke:#cbd5e0,color:#fff
+    style E fill:#2b6cb0,stroke:#90cdf4,color:#fff
+    style F fill:#2b6cb0,stroke:#90cdf4,color:#fff
+    style E1 fill:#4a5568,stroke:#cbd5e0,color:#fff
+    style E2 fill:#4a5568,stroke:#cbd5e0,color:#fff
+    style F1 fill:#2f855a,stroke:#9ae6b4,color:#fff
+    style F2 fill:#2f855a,stroke:#9ae6b4,color:#fff
+    style F3 fill:#9b2c2c,stroke:#feb2b2,color:#fff
+```
+
 > **Critical Success on finance:** 
 > Player get the object they were looking for easily, and at a lower price than expected. The player also acquires a free "short term investment" item.
 
