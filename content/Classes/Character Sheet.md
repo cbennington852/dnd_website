@@ -829,20 +829,20 @@ const CLASS_INFO = {
         "body": "+10% (2 pts) to any base stat (e.g., STR, CON, DEX)."
       },
       {
-        "name": "Lethal Burst",
-        "body": "Add +10% lethality to all firearms rolls."
-      },
-      {
-        "name": "Killer Instincts",
-        "body": "Killing monsters results in a 1d6 sanity gain. Monsters surviving a fight with your character results in a 1d6 sanity loss."
+        "name": "Dastardly  Skills",
+        "body": "Choose one of the <a href='./gunslinger' >following skills</a>"
       },
       {
         "name": "Trained Shooter",
-        "body": "Aiming bonus is now +40% (was +20% previously)."
+        "body": "Aiming bonus is now +40% (was 20% previously)"
       },
       {
-        "name": "Burst fire",
-        "body": "Once per session, shoot twice on a single turn."
+        "name": "Like the wild west",
+        "body": "Heavy pistols can now be concealed. Body armour durability no longer degrades."
+      },
+      {
+        "name": "The ultimate weapon ",
+        "body": "Choose one of the <a href='./gunslinger' >following skills</a>"
       }
     ],
     "Close Combat Specialist" : [
@@ -890,11 +890,11 @@ const CLASS_INFO = {
     },
     {
       "name": "My baby",
-      "body": "Creation of a custom weapon, Major Expense or below. This has the following buffs: 30% more accurate OR 1d6 more damaging."
+      "body": "Create one <a href='./prepper' >custom weapon</a>."
     },
     {
       "name": "Improvements",
-      "body": "Upgrade your custom weapon once again. Add 10% lethality to the weapon OR add a 1d6 per turn (poison, fire, or radiation) effect. OR Add a once per session detonator which destroys your weapon (you can spend a home scene to make a new one) which deals 2d20 to anyone in a 30m radius."
+      "body": "Choose one of the <a href='./prepper' >following upgrades</a>"
     }
   ],
 "Abomination" : [
