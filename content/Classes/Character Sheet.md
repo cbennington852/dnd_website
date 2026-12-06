@@ -37,7 +37,7 @@
 .grid-container-3 {
   display: grid;
   /* Creates two equal columns using 'fr' units */
-  grid-template-columns: 1fr 1fr 1fr; 
+  grid-template-columns: 1fr 1fr 1fr ; 
   gap: 20px; /* Optional: adds space between the two columns */
 }
 
@@ -507,7 +507,17 @@ input[type="file"] {
         <div  class="wip active"></div>
         </span>
       </div>
-      <div class="grid-container-3">
+      <div class="grid-container">
+        <div class="column">
+          <label for="username">Current Sanity:</label>
+          <input type="number"  name="current_sanity" placeholder="">
+        </div>
+        <div class="column">
+          <label for="username">Breaking Point:</label>
+          <input type="number"  name="breaking_point" placeholder="">
+        </div>
+      </div>
+      <div class="grid-container">
         <div class="column">
           <label for="username">Armour:</label>
           <input 
@@ -519,12 +529,11 @@ input[type="file"] {
           >
         </div>
         <div class="column">
-          <label for="username">Current Sanity:</label>
-          <input type="number"  name="current_sanity" placeholder="">
-        </div>
-        <div class="column">
-          <label for="username">Breaking Point:</label>
-          <input type="number"  name="breaking_point" placeholder="">
+          <label for="username">Initiative Bonus:</label>
+          <label 
+            style="font-size : large;"
+            id="initiative_bonus" 
+          >
         </div>
       </div>
       <label for="comments">Physical Description:</label>
@@ -1318,6 +1327,7 @@ document.getElementById("upload-button").addEventListener('click' , () => {
 });
 window.addEventListener('load', () => {
   loadInputsFromMemory();
+  document.querySelector('#stat-dexterity')?.dispatchEvent(new Event('change'));
   saveAllInputs();
 });
 // Horrible way to handle those a links n'stuff
@@ -1373,6 +1383,29 @@ function registerPopupModal(modalId , openModelButtonId , modalSubmissionButtonI
     load_core_stats_data();
   });
 }
+const buttonHandler = {
+  handleEvent(event) {
+    if (event.type === 'change') {
+      const current_alertness = Number(document.querySelector('#alertness').value);
+      const current_dexterity = Number(document.querySelector('#stat-dexterity').value);
+      console.log(current_alertness , current_dexterity , document.querySelector('#alertness') , document.querySelector('#stat-dexterity'));
+      const constant_divisor = 1.5;
+      const initiative_offset = -4;
+      const new_initiative = Math.round(((current_alertness + current_dexterity) / constant_divisor) / 10) + initiative_offset;
+      if (new_initiative > 0) {
+        document.querySelector('#initiative_bonus').innerHTML = ` + ${new_initiative}`;
+      }
+      else if (new_initiative === 0) {
+        document.querySelector('#initiative_bonus').innerHTML = ` + ${new_initiative}`;
+      }
+      else {
+        document.querySelector('#initiative_bonus').innerHTML = ` - ${-1*new_initiative}`;
+      }
+    }
+  }
+};
+document.querySelector('#alertness').addEventListener('change', buttonHandler);
+document.querySelector('#stat-dexterity').addEventListener('change' , buttonHandler);
 
 </script>
 

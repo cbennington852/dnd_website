@@ -6,7 +6,7 @@ A Delta green specialist focusing mostly on melee abilities.
 +10% to any base stat. Example Strength, Constitution, Dexterity...
 ## 3. Killer Instincts
 * Killing monsters results in a 1d6 sanity gain
-* Monsters surviving a fight with your charicter results in a 1d6 sanity loss.
+* Monsters surviving a fight with your character results in a 1d6 sanity loss.
 ## 4. Tough it out
 Once per session, when taking damage greater than a d4, reduce that damage to a d4
 ## 5. Lethal blow

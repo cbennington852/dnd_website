@@ -12,15 +12,20 @@ Ex: Unusual → Standard
 Military Restricted weapons are no longer restricted and can be manufactured at home. 
 
 ## 5. My baby
-Creation of a custom weapon, Major Expense or below. This has the following buffs.
-* 30% more accurate
-or
-* 1d6 more damaging
+Create a custom weapon for free. Choose one of the following.
+| Item Type           | Effect                                                                                                                                                                                                                                                                               |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Custom Firearm      | Select a Very Expensive or less Firearm for free. Pick one of the following bonuses.<br>1. An Additional 1d4 of damage.<br>2.  +5% Lethality <br>3. +10% to hit                                                                                                                       |
+| Custom Vest         | Create a Custom Flack Jacket. It has an armor score of 6, and it's durability resets back to 6 at the start of the session. You can wear it without penalties.                                                                                                                      |
+| Custom Heavy Weapon | Select a Very Expensive or less Heavy Weapon for free. Pick one of the following bonuses.<br>1. An Additional 1d4 of damage.<br>2. +5% lethality.<br>3. +10 to hit. |
+
+
 
 ## 6. Improvements
-Upgrade your custom weapon once again.
-1. Add 10% lethality to the weapon.
-or
-2. Add a 1d6 per turn (poison, fire, or radiation) effect.
-or
-3. A once per session detonator which destroys your weapon (You can spend a home scene to make a new one). Dealing 2d20 to anyone in a 30m radius. 
+Argument your custom weapon. Choose one of the following.
+
+| Item Type                 | Effect                                                                                                                            |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Smart Ownership Detection | If someone that isn't you or an ally touches your custom weapon, they take 1d12 electrical damage.                                |
+| Corrosive Components       | Add a 1d6 per turn (poison, fire, or radiation) effect.                                                                           |
+| Self Destruct             | Sacrifice the Custom weapon, destroying it. deal 2d20 to anyone within a 20m radius. You can rebuild it by spending a home scene. |
