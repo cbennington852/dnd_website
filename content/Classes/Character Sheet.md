@@ -841,7 +841,7 @@ const CLASS_INFO = {
         "body": "Heavy pistols can now be concealed. Body armour durability no longer degrades."
       },
       {
-        "name": "The ultimate weapon ",
+        "name": "Pick one of the following to add. ",
         "body": "Choose one of the <a href='./gunslinger' >following skills</a>"
       }
     ],
@@ -890,7 +890,7 @@ const CLASS_INFO = {
     },
     {
       "name": "My baby",
-      "body": "Create one <a href='./prepper' >custom weapon</a>."
+      "body": "Create one <a href='./prepper' >custom weapon</a> list."
     },
     {
       "name": "Improvements",

@@ -1131,7 +1131,10 @@ table {
         });
         // 3. Grab the classname and replace the class detail with it. 
         // NOTE: Class info and things here!!!
-        data['class_name'] = document.querySelector(".class_selection_item.active").class_name;
+        console.log(document.querySelector(".class_selection_item.active"));
+        const activeItem = document.querySelector('.class_selection_item.active');
+        const className = activeItem?.dataset.class_name;
+        data['class_name'] = className;
         console.log("Class info" + data['class_name']);
         data['class_level'] = "0";
         // data['class_name'] = "Gunslinger";
