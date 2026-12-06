@@ -158,7 +158,7 @@ th, td {
   
   /* Internal pixel shading for a pseudo-3D look */
   box-shadow: 
-    inset -2px -2px 0px #a30022, /* Dark red bottom/right shadow */
+    inset -2px -2px 0px #a04901, /* Dark red bottom/right shadow */
     inset 2px 2px 0px #ff6687;   /* Light red top/left highlight */
 }
 
@@ -547,7 +547,7 @@ input[type="file"] {
       </div>
       <div class="column">
         <label for="comments">Mental Disorders:</label>
-        <textarea  name="mental_disorders" rows="4" cols="50"></textarea>
+        <textarea  name="mental_disorders" rows="4" cols="50" ></textarea>
       </div>
     </div>
   </section>

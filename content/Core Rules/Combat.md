@@ -2,7 +2,7 @@
 Agents and Monsters both take turns during combat. Unless otherwise stated a agent or monster has one action per turn. A turn is about 8 seconds. 
 
 ## Initiative 
-The person who rolls first is determined by a combination of alertness and dexterity. 
+Each creature participating in combat rolls a d12. They then add their initiative bonus to their score. Order is determined by who rolls highest.
 
 ### Being ambushed
 If Agents is being ambushed or attacked, they must roll alertness, if they get a chance to use an action before they are attacked. 
