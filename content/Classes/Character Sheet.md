@@ -538,10 +538,18 @@ input[type="file"] {
       </div>
       <label for="comments">Physical Description:</label>
       <textarea  name="physical_description" rows="4" cols="50"></textarea>
-      <label for="comments">Mental Disorders:</label>
-      <textarea  name="mental_disorders" rows="4" cols="50"></textarea>
     </div>
   </div>
+  <div  class="grid-container">
+      <div class="column">
+        <label for="notes">Notes:</label>
+        <textarea  name="notes" rows="4" cols="50"></textarea>
+      </div>
+      <div class="column">
+        <label for="comments">Mental Disorders:</label>
+        <textarea  name="mental_disorders" rows="4" cols="50"></textarea>
+      </div>
+    </div>
   </section>
   <section>
   <div class="divider-sheet"><h3>Detailed Skills</h3></div>
@@ -661,8 +669,6 @@ input[type="file"] {
       </table>
       <label for="comments">Inventory:</label>
       <textarea  name="inventory" rows="4" cols="50"></textarea>
-      <label for="notes">Notes:</label>
-      <textarea  name="notes" rows="4" cols="50"></textarea>
     </div>
     <div class="column">
       <!--We have a class name + a list of class attributes + link to full page. Also, an edit class modal button-->
