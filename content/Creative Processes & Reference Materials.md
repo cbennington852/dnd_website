@@ -100,6 +100,37 @@ All drawings are created using [google draw](https://docs.google.com/drawings/).
   </div>
 </div>
 
+
+<div class='my-row'>
+  <div class='my-col'>
+    <h3>Second Draft of Agent Cottons Character design</h3>
+   <p>A more lore accurate drawing of agent cotton. Inspired by Judy from CyberPunk. (IDK, I had been playing it recently).</p>
+  </div>
+  <div class='my-col'>
+    <img src="./new_cotton.png" >
+  </div>
+</div>
+
+
+<div class='my-row'>
+  <div class='my-col'>
+    <h3>Fan art</h3>
+   <p>An artistic depiction of Agent Lomen, one of our playtesters, as she realizes she forgot her gun upstairs and is now trapped in the basement. Alone and unarmed. Inspired by <a href="https://i.pinimg.com/originals/f7/e5/9d/f7e59d98f95480fb4bb87b4493c5e684.jpg">this </a> pinterest post.</p>
+  </div>
+  <div class='my-col'>
+    <img src="./stairs-forever-woman.png" >
+  </div>
+</div>
+
+<div class='my-row'>
+  <div class='my-col'>
+    <h3>Fan art</h3>
+   <p>An artistic depection of Agent Sausage successfully convincing the local police officer that he is also totally a police officer. Inspired by <a href="https://i.ytimg.com/vi/nFnMx4KWehY/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLD8TLLhqTrPq-dyAPO18M_M30eLqg" >this</a> image of real police officers </p>
+  </div>
+  <div class='my-col'>
+    <img src="./gunfight.png" >
+  </div>
+</div>
 <!-- <div class='my-row'>
   <div class='my-col'>
     <h3>Shog-a-lite</h3>
