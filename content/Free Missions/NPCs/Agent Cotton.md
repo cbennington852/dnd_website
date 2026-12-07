@@ -21,7 +21,8 @@ img {
 
 
 <!-- ![[cotton.png]] -->
-<img src="./cotton.png" width=300px;>
+<img src="./new_cotton.png" width=600px;>
+
 <!--Inspiration image : https://www.fbi.gov/image-repository/female-special-agents-denise-biehn.jpg/@@images/image/high-->
 
 A young blonde woman. She wears an FBI vest, and and an automatic UZI in her right gun holster. She sounds a little bit insane. Also a tiny bit forgetful. She is a Redline friendly who occasionally accompanies players on missions.
